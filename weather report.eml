@@ -1,0 +1,248 @@
+Return-Path: <nihlakp2006@gmail.com>
+Received: from [10.221.248.136] ([2401:4900:93dd:1236:cc0f:d385:6833:fda])
+        by smtp.gmail.com with ESMTPSA id d2e1a72fcca58-8ef7608c012sm4691075b3a.2.2026.12.16.01.56.43
+        for <nihlakp2006@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Wed, 16 Dec 2026 01:56:44 -0800 (PST)
+Message-ID: <6b22605c.571322f8.1f7683.f483@mx.google.com>
+Date: Wed, 16 Dec 2026 01:56:44 -0800 (PST)
+Subject: Weather Report - Chennai, India - 16 Dec 2026 15:26 - Umbrella: No,
+ Transport: Car
+From: nihlakp2006@gmail.com
+To: nihlakp2006@gmail.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4658635607224082811=="
+
+--===============4658635607224082811==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+WEATHER REPORT - Chennai, India
+Generated 2026-12-16 15:26 | Data: Open-Meteo | Analysis: Rule-based (Groq un=
+available)
+
+SUMMARY
+-------
+Currently mainly clear at 28 C (feels like 30 C); no significant rain expecte=
+d.
+
+CURRENT CONDITIONS
+------------------
++-------------------+-----------------------------+
+| Metric            | Value                       |
++-------------------+-----------------------------+
+| Condition         | Mainly clear                |
+| Temperature       | 28.0 C (feels like 30.2 C)  |
+| Humidity          | 68%                         |
+| Cloud cover       | 31%                         |
+| Wind              | 16.4 km/h (gusts 41.8 km/h) |
+| Precipitation now | 0.0 mm                      |
++-------------------+-----------------------------+
+
+TODAY'S OUTLOOK
+---------------
++-------------------+-----------------+
+| Metric            | Value           |
++-------------------+-----------------+
+| Condition         | Light drizzle   |
+| High / Low        | 29.0 C / 24.5 C |
+| Rain chance (max) | 11%             |
+| Total rain        | 1.5 mm          |
+| Max wind          | 16.7 km/h       |
+| UV index (max)    | 7.0             |
+| Sunrise / Sunset  | 06:23 / 17:45   |
++-------------------+-----------------+
+
+NEXT 12 HOURS
+-------------
++-------------+----------+-------------+-----------+-------------+-----------=
+----+
+| Time        | Temp (C) | Rain chance | Rain (mm) | Wind (km/h) | Condition =
+    |
++-------------+----------+-------------+-----------+-------------+-----------=
+----+
+| 16:00       | 27.3     | 1%          | 0.0       | 15.0        | Mainly cle=
+ar  |
+| 18:00       | 25.9     | 0%          | 0.0       | 11.1        | Overcast  =
+    |
+| 20:00       | 25.4     | 0%          | 0.0       | 8.9         | Partly clo=
+udy |
+| 22:00       | 25.3     | 0%          | 0.0       | 8.2         | Partly clo=
+udy |
+| 00:00 (+1d) | 24.7     | 0%          | 0.0       | 7.2         | Overcast  =
+    |
+| 02:00 (+1d) | 24.4     | 0%          | 0.0       | 7.4         | Overcast  =
+    |
++-------------+----------+-------------+-----------+-------------+-----------=
+----+
+
+RECOMMENDATIONS
+---------------
++--------------------+--------+----------------------------------------------=
+------------------+
+| Topic              | Advice | Reason                                       =
+                  |
++--------------------+--------+----------------------------------------------=
+------------------+
+| Umbrella           | No     | Low rain risk (at most 1% chance) in the next=
+ 12 hours.        |
+| Transport          | Car    | Wet or windy conditions make a bike less safe=
+ and comfortable. |
+| Clothing           | -      | Light cotton clothing.                       =
+                  |
+| Rain preparation   | -      | No rain preparation needed.                  =
+                  |
+| Best travel window | -      | Any time in the next 12 hours.               =
+                  |
++--------------------+--------+----------------------------------------------=
+------------------+
+
+ALERTS
+------
+No weather alerts.
+
+--===============4658635607224082811==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Arial,Helvetica,sans-serif;font-size:14px;co=
+lor:#000;"><h2 style=3D"margin:0 0 4px 0;">WEATHER REPORT - Chennai, India</h=
+2><p style=3D"margin:0 0 12px 0;font-size:12px;">Generated 2026-12-16 15:26 |=
+ Data: Open-Meteo | Analysis: Rule-based (Groq unavailable)</p><h3 style=3D"m=
+argin:16px 0 6px 0;font-size:15px;">Summary</h3><p style=3D"margin:0;">Curren=
+tly mainly clear at 28 C (feels like 30 C); no significant rain expected.</p>=
+<h3 style=3D"margin:16px 0 6px 0;font-size:15px;">Current Conditions</h3><tab=
+le style=3D"border-collapse:collapse;"><tr><th style=3D"border:1px solid #000=
+;padding:4px 8px;text-align:left;vertical-align:top;">Metric</th><th style=3D=
+"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">V=
+alue</th></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;text-ali=
+gn:left;vertical-align:top;">Condition</td><td style=3D"border:1px solid #000=
+;padding:4px 8px;text-align:left;vertical-align:top;">Mainly clear</td></tr><=
+tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertica=
+l-align:top;">Temperature</td><td style=3D"border:1px solid #000;padding:4px =
+8px;text-align:left;vertical-align:top;">28.0 C (feels like 30.2 C)</td></tr>=
+<tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertic=
+al-align:top;">Humidity</td><td style=3D"border:1px solid #000;padding:4px 8p=
+x;text-align:left;vertical-align:top;">68%</td></tr><tr><td style=3D"border:1=
+px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Cloud cove=
+r</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vert=
+ical-align:top;">31%</td></tr><tr><td style=3D"border:1px solid #000;padding:=
+4px 8px;text-align:left;vertical-align:top;">Wind</td><td style=3D"border:1px=
+ solid #000;padding:4px 8px;text-align:left;vertical-align:top;">16.4 km/h (g=
+usts 41.8 km/h)</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8=
+px;text-align:left;vertical-align:top;">Precipitation now</td><td style=3D"bo=
+rder:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">0.0 =
+mm</td></tr></table><h3 style=3D"margin:16px 0 6px 0;font-size:15px;">Today&#=
+x27;s Outlook</h3><table style=3D"border-collapse:collapse;"><tr><th style=3D=
+"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">M=
+etric</th><th style=3D"border:1px solid #000;padding:4px 8px;text-align:left;=
+vertical-align:top;">Value</th></tr><tr><td style=3D"border:1px solid #000;pa=
+dding:4px 8px;text-align:left;vertical-align:top;">Condition</td><td style=3D=
+"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">L=
+ight drizzle</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;=
+text-align:left;vertical-align:top;">High / Low</td><td style=3D"border:1px s=
+olid #000;padding:4px 8px;text-align:left;vertical-align:top;">29.0 C / 24.5 =
+C</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:=
+left;vertical-align:top;">Rain chance (max)</td><td style=3D"border:1px solid=
+ #000;padding:4px 8px;text-align:left;vertical-align:top;">11%</td></tr><tr><=
+td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-al=
+ign:top;">Total rain</td><td style=3D"border:1px solid #000;padding:4px 8px;t=
+ext-align:left;vertical-align:top;">1.5 mm</td></tr><tr><td style=3D"border:1=
+px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Max wind</=
+td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertica=
+l-align:top;">16.7 km/h</td></tr><tr><td style=3D"border:1px solid #000;paddi=
+ng:4px 8px;text-align:left;vertical-align:top;">UV index (max)</td><td style=
+=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;=
+">7.0</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;text-al=
+ign:left;vertical-align:top;">Sunrise / Sunset</td><td style=3D"border:1px so=
+lid #000;padding:4px 8px;text-align:left;vertical-align:top;">06:23 / 17:45</=
+td></tr></table><h3 style=3D"margin:16px 0 6px 0;font-size:15px;">Next 12 Hou=
+rs</h3><table style=3D"border-collapse:collapse;"><tr><th style=3D"border:1px=
+ solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Time</th><th=
+ style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-alig=
+n:top;">Temp (C)</th><th style=3D"border:1px solid #000;padding:4px 8px;text-=
+align:left;vertical-align:top;">Rain chance</th><th style=3D"border:1px solid=
+ #000;padding:4px 8px;text-align:left;vertical-align:top;">Rain (mm)</th><th =
+style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align=
+:top;">Wind (km/h)</th><th style=3D"border:1px solid #000;padding:4px 8px;tex=
+t-align:left;vertical-align:top;">Condition</th></tr><tr><td style=3D"border:=
+1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">16:00</td=
+><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-=
+align:top;">27.3</td><td style=3D"border:1px solid #000;padding:4px 8px;text-=
+align:left;vertical-align:top;">1%</td><td style=3D"border:1px solid #000;pad=
+ding:4px 8px;text-align:left;vertical-align:top;">0.0</td><td style=3D"border=
+:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">15.0</td=
+><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-=
+align:top;">Mainly clear</td></tr><tr><td style=3D"border:1px solid #000;padd=
+ing:4px 8px;text-align:left;vertical-align:top;">18:00</td><td style=3D"borde=
+r:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">25.9</t=
+d><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical=
+-align:top;">0%</td><td style=3D"border:1px solid #000;padding:4px 8px;text-a=
+lign:left;vertical-align:top;">0.0</td><td style=3D"border:1px solid #000;pad=
+ding:4px 8px;text-align:left;vertical-align:top;">11.1</td><td style=3D"borde=
+r:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Overcas=
+t</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:=
+left;vertical-align:top;">20:00</td><td style=3D"border:1px solid #000;paddin=
+g:4px 8px;text-align:left;vertical-align:top;">25.4</td><td style=3D"border:1=
+px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">0%</td><td=
+ style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-alig=
+n:top;">0.0</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align=
+:left;vertical-align:top;">8.9</td><td style=3D"border:1px solid #000;padding=
+:4px 8px;text-align:left;vertical-align:top;">Partly cloudy</td></tr><tr><td =
+style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align=
+:top;">22:00</td><td style=3D"border:1px solid #000;padding:4px 8px;text-alig=
+n:left;vertical-align:top;">25.3</td><td style=3D"border:1px solid #000;paddi=
+ng:4px 8px;text-align:left;vertical-align:top;">0%</td><td style=3D"border:1p=
+x solid #000;padding:4px 8px;text-align:left;vertical-align:top;">0.0</td><td=
+ style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-alig=
+n:top;">8.2</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align=
+:left;vertical-align:top;">Partly cloudy</td></tr><tr><td style=3D"border:1px=
+ solid #000;padding:4px 8px;text-align:left;vertical-align:top;">00:00 (+1d)<=
+/td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertic=
+al-align:top;">24.7</td><td style=3D"border:1px solid #000;padding:4px 8px;te=
+xt-align:left;vertical-align:top;">0%</td><td style=3D"border:1px solid #000;=
+padding:4px 8px;text-align:left;vertical-align:top;">0.0</td><td style=3D"bor=
+der:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">7.2</=
+td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertica=
+l-align:top;">Overcast</td></tr><tr><td style=3D"border:1px solid #000;paddin=
+g:4px 8px;text-align:left;vertical-align:top;">02:00 (+1d)</td><td style=3D"b=
+order:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">24.=
+4</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vert=
+ical-align:top;">0%</td><td style=3D"border:1px solid #000;padding:4px 8px;te=
+xt-align:left;vertical-align:top;">0.0</td><td style=3D"border:1px solid #000=
+;padding:4px 8px;text-align:left;vertical-align:top;">7.4</td><td style=3D"bo=
+rder:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Over=
+cast</td></tr></table><h3 style=3D"margin:16px 0 6px 0;font-size:15px;">Recom=
+mendations</h3><table style=3D"border-collapse:collapse;"><tr><th style=3D"bo=
+rder:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Topi=
+c</th><th style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vert=
+ical-align:top;">Advice</th><th style=3D"border:1px solid #000;padding:4px 8p=
+x;text-align:left;vertical-align:top;">Reason</th></tr><tr><td style=3D"borde=
+r:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">Umbrell=
+a</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vert=
+ical-align:top;">No</td><td style=3D"border:1px solid #000;padding:4px 8px;te=
+xt-align:left;vertical-align:top;">Low rain risk (at most 1% chance) in the n=
+ext 12 hours.</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px=
+;text-align:left;vertical-align:top;">Transport</td><td style=3D"border:1px s=
+olid #000;padding:4px 8px;text-align:left;vertical-align:top;">Car</td><td st=
+yle=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:t=
+op;">Wet or windy conditions make a bike less safe and comfortable.</td></tr>=
+<tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertic=
+al-align:top;">Clothing</td><td style=3D"border:1px solid #000;padding:4px 8p=
+x;text-align:left;vertical-align:top;">-</td><td style=3D"border:1px solid #0=
+00;padding:4px 8px;text-align:left;vertical-align:top;">Light cotton clothing=
+.</td></tr><tr><td style=3D"border:1px solid #000;padding:4px 8px;text-align:=
+left;vertical-align:top;">Rain preparation</td><td style=3D"border:1px solid =
+#000;padding:4px 8px;text-align:left;vertical-align:top;">-</td><td style=3D"=
+border:1px solid #000;padding:4px 8px;text-align:left;vertical-align:top;">No=
+ rain preparation needed.</td></tr><tr><td style=3D"border:1px solid #000;pad=
+ding:4px 8px;text-align:left;vertical-align:top;">Best travel window</td><td =
+style=3D"border:1px solid #000;padding:4px 8px;text-align:left;vertical-align=
+:top;">-</td><td style=3D"border:1px solid #000;padding:4px 8px;text-align:le=
+ft;vertical-align:top;">Any time in the next 12 hours.</td></tr></table><h3 s=
+tyle=3D"margin:16px 0 6px 0;font-size:15px;">Alerts</h3><p style=3D"margin:0;=
+">No weather alerts.</p></body></html>
+
+--===============4658635607224082811==--
